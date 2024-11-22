@@ -1,3 +1,5 @@
+# List of all items obtainable in Astro and their usages.
+
 ### Lead  
 > A mineral used for crafting.  
 > Found on the Martian surface as deposits. Use a drill to collect it.  
