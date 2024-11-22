@@ -5,3 +5,5 @@ Welcome to the Astro wiki!
 [Controls](https://github.com/adamosnacho/Astro/wiki/Controls)
 
 [Commands](https://github.com/adamosnacho/Astro/wiki/Commands)
+
+[Recipe Book](https://github.com/adamosnacho/Astro/wiki/Recipe-Book)
