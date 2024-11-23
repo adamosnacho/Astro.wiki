@@ -32,7 +32,15 @@
 
 ### Lead Pickaxe  
 > Used to break tiles placed by players (e.g., drills or crafting pots).  
-> Breaks after being used 10 times.  
+> Wear
+> Breaking tiles wears the pickaxe down by 10%.
+> Breaking terrain tile wears the pickaxe down by 3%.
+
+### Aluminum Pickaxe  
+> Used to break tiles placed by players (e.g., drills or crafting pots).  
+> Wear
+> Breaking tiles wears the pickaxe down by 2%.
+> Breaking terrain tile wears the pickaxe down by 1%.
 
 ### Bag  
 > Stores up to 8 items.  
@@ -77,4 +85,17 @@
 > Right-click a rock to make an unlit torch.  
 
 ### Rock  
-> Right-click a rock lying on the ground to turn it into a crafting pot.  
+> Right-click a rock lying on the ground to turn it into a crafting pot.
+
+### Matter
+> Craftable item, used for loading the building hammer with tiles using the matter printer.
+
+### Matter Printer
+> Used to load building hammers with tiles using matter.
+> Must be heated by a fire placed under it to work.
+> Once a hammer is placed in it, the player will be prompted to choose which tile to convert from matter.
+> Put matter into the matter printer to load into a building hammer (must be first placed).
+
+### Building Hammer
+> Used to place tiles.
+> Load it with matter using a matter printer (At this step the player also chooses what tile should the hammer place)
